@@ -6,7 +6,7 @@ const SideBar = () => {
 
   return (
     <div
-      className={`w-48 p-5 shadow-lg bg-white h-full fixed md:static z-50 ${
+      className={`w-48 p-5 shadow-lg bg-white h-full fixed md:static z- ${
         isMenuOpen ? "block" : "hidden"
       } md:block`}
     >
