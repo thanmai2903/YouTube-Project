@@ -4,9 +4,12 @@ import { Link } from "react-router-dom";
 const SideBar = () => {
   const isMenuOpen = useSelector((store) => store.app.isMenuOpen);
 
-  if (!isMenuOpen) return null;
   return (
-    <div className="p-5 shadow-lg w-48">
+    <div
+      className={`w-48 p-5 shadow-lg bg-white h-full fixed md:static z-50 ${
+        isMenuOpen ? "block" : "hidden"
+      } md:block`}
+    >
       <ul>
         <li>
           <Link to="/">Home</Link>
@@ -15,7 +18,7 @@ const SideBar = () => {
         <li>Gaming</li>
         <li>Movies</li>
       </ul>
-      <h1 className="font-bold">Subscriptions</h1>
+      <h1 className="font-bold  mt-4">Subscriptions</h1>
       <ul>
         <li>Music</li>
         <li>Sports</li>

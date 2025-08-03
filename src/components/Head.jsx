@@ -3,6 +3,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { toggleMenu } from "../utils/appSlice";
 import { YOUTUBE_SEARCH_API } from "../utils/constants";
 import { cacheResults } from "../utils/searchSlice";
+
 const Head = () => {
   const [searchQuery, setSearchQuery] = useState("");
   const [suggestions, setSuggestions] = useState([]);
@@ -55,7 +56,7 @@ const Head = () => {
       <div className="flex col-span-1">
         <img
           onClick={() => toggleMenuHandler()}
-          className="h-8 cursor-pointer"
+          className="h-8 cursor-pointer md:hidden"
           alt="Hamberger img"
           src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAYFBMVEX///8AAABLS0vPz8+Wlpb39/ehoaHu7u6NjY3n5+eCgoKsrKy+vr7IyMjv7+8vLy9ycnJbW1t4eHgYGBg5OTnb29tiYmIxMTEJCQlQUFCRkZEfHx+4uLg/Pz8QEBA4ODiTPnadAAACe0lEQVR4nO3dCW7CMBCF4bQQlpawltK9979lRSOEKqqxwZZGb/J/J3ijxCF2BrtpAAAAAAAAAAAAAAAAACC+djHb3OvYzBbtVfXNt3d6tvP8AmfeYW80y71BV95Jb7bKulXbnXfOArtlRoXf3imLPKULfPDOWOghVeDeO2GxfaLCZ++AxZ7tAqfe+SqYmhU+eser4NGscO0dr4K1WaHuj/3ZwazwxTteBS9mhd7pqjArVH5jO9mZFb56x6vg1azwzTteBW9mhSPveBWMzAqbd+98xd7tApuJd8Bik0SF8hcxdQn1R2JiFB5pv3zbr90BhmJyEPYW3jlvtsgrsGmWmpOodc5C28l8rDaPWo2vWPLutfuRjv11Xy0AAAAAAAAAAICUaTcZ65h0ds/lpQ+91qH7jyvq69Q+rfVWXW6Bus3syTb23sY7Z4FNToGaX7hP7AbhX9rNJhntJvrN+ql2Bd2nzEniadN656vAblrQbRY6s9uG9G/S1G366R2vgk+zwi/veBV8mRV6p6ti4Ncw/jiM/yyN/3sY/50mwG2amgUvvQMWS7ZCh58fDmCOr/2X/Kx1GuWnTeZa2wDWS5v4a95H0b9bAAAAAAAAAAAAIcH3iYq+11f4/dp024Yy99wLv2+idrtJRrNJ/P1Lw+9BqzwIe6mhqH4JkxdRfRQe2SMx/p7seo1Cl+x99eOfjeCdrgqzwvhnlKjNmf5jnzOjOW36y24T1n7t7tkv3/p/A06d2SXd5N1LnLs2gLPzhNvYexnN7E/eGYtknGEpfg5p3lGrB++cNzvkLgxHPw+4GcCZzsdbtRM7l7vjhAsAAAAAAAAAAAAAAAAAQ/ADAnZUjrcBInYAAAAASUVORK5CYII="
         />

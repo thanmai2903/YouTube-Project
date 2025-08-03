@@ -4,9 +4,15 @@ import VideoContainer from "./VideoContainer";
 import SideBar from "./SideBar";
 const MainContainer = () => {
   return (
-    <div className="col-span-11 flex-1">
-      <ButtonList />
-      <VideoContainer />
+    <div className="flex flex-col px-2 py-2 w-full">
+      <div className="mb-2">
+        <ButtonList />
+      </div>
+
+      {/* Video Container */}
+      <div className="flex-grow">
+        <VideoContainer />
+      </div>
     </div>
   );
 };
